@@ -66,7 +66,7 @@ Store-style dashboard for hosts, approvals, and capacity planning. Light and dar
 
 ## Install
 
-Needs a cluster with Metal3 Bare Metal Operator (and Ironic for real hardware). Charts and images come with the commercial package.
+Needs a cluster with Metal3 Bare Metal Operator (and Ironic for real hardware). Charts and images come with the commercial package: they are not publicly downloadable, so the command below works only once you have access.
 
 ```bash
 helm upgrade --install ironwolf oci://ghcr.io/zyvorai/charts/ironwolf \
@@ -120,7 +120,7 @@ Trial: a 30-day trial key is available at [zyvor.dev/contact?intent=trial&produc
 
 ## Talk to Zyvor
 
-[Book a demo](https://zyvor.dev/schedule?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_cta) · [60-day evaluation](https://zyvor.dev/poc?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_cta) · [sales@zyvor.dev](mailto:sales@zyvor.dev)
+[60-day evaluation](https://zyvor.dev/poc?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_cta) · [sales@zyvor.dev](mailto:sales@zyvor.dev)
 
 ---
 
