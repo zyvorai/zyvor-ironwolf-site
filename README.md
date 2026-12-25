@@ -8,7 +8,7 @@
 [![License: Zyvor Production v2.0](https://img.shields.io/badge/License-Zyvor%20Production%20v2.0-0071e3)](LICENSE)
 
 [![Book a demo](https://img.shields.io/badge/Book_a_demo-0071e3?style=for-the-badge)](https://zyvor.dev/schedule?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_hero)
-[![30-day PoC](https://img.shields.io/badge/30--day_PoC-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_hero)
+[![60-day evaluation](https://img.shields.io/badge/60--day_evaluation-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_hero)
 [![Read the docs](https://img.shields.io/badge/Read_the_docs-63e6be?style=for-the-badge)](https://zyvorai.github.io/zyvor-ironwolf-site/)
 
 <img src="assets/hero/ironwolf-hero-dark.jpg" alt="IronWolf — Metal3 bare-metal automation for enterprise fleets" width="100%">
@@ -120,7 +120,7 @@ Trial: a 30-day trial key is available at [zyvor.dev/contact?intent=trial&produc
 
 ## Talk to Zyvor
 
-[Book a demo](https://zyvor.dev/schedule?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_cta) · [30-day PoC](https://zyvor.dev/poc?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_cta) · [sales@zyvor.dev](mailto:sales@zyvor.dev)
+[Book a demo](https://zyvor.dev/schedule?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_cta) · [60-day evaluation](https://zyvor.dev/poc?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_cta) · [sales@zyvor.dev](mailto:sales@zyvor.dev)
 
 ---
 
