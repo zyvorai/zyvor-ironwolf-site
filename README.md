@@ -11,7 +11,7 @@
 [![30-day PoC](https://img.shields.io/badge/30--day_PoC-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=ironwolf&utm_campaign=readme_hero)
 [![Read the docs](https://img.shields.io/badge/Read_the_docs-63e6be?style=for-the-badge)](https://zyvorai.github.io/zyvor-ironwolf-site/)
 
-<img src="assets/hero/ironwolf-hero-dark.jpg" alt="IronWolf — Metal3 bare-metal automation for enterprise fleets" width="100%">
+<img src="docs/assets/hero.svg" width="100%" alt="IronWolf — Metal3 bare-metal automation for enterprise fleets">
 
 ### Claim the metal. Keep the fleet honest.
 
