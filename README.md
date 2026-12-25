@@ -64,6 +64,18 @@ Store-style dashboard for hosts, approvals, and capacity planning. Light and dar
 | **Fleet ops** | Health score, quarantine, dry-run, capacity plan, WS fan-out for approvals and bootstrap jobs |
 | **IaC** | Terraform typed resources and Crossplane composition examples (with your package) |
 
+## How it works
+
+```mermaid
+flowchart LR
+  U["kubectl, Helm,<br/>web dashboard"] --> K[Kubernetes API]
+  K <--> M["IronWolf manager<br/>claims, firmware, power, remediation"]
+  M --> B["Metal3 BareMetalHost"]
+  B --> I[Ironic] --> H[Your hosts]
+```
+
+Details: [Architecture](docs/architecture.md).
+
 ## Install
 
 Needs a cluster with Metal3 Bare Metal Operator (and Ironic for real hardware). Charts and images come with the commercial package: they are not publicly downloadable, so the command below works only once you have access.
