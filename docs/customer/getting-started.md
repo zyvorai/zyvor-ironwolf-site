@@ -54,7 +54,7 @@ After a successful login the UI leaves `/login` and lands on the dashboard (stay
 
 **Claims** → create wizard: set counts and strategy, optionally **pick hosts and roles** (including `gpu-worker`) → wait for **Fulfilled** → claim detail **Bootstrap** (K8s version + CNI) → **Apply & watch** → download kubeconfig from the claim or **Target Clusters**.
 
-Minimal two-node path: 1 control plane + 1 worker, pick both hosts, Bootstrap with Cilium. See [workflows](workflows.md) and [Claims](pages/orchestration/claims.md).
+Minimal two-node path: 1 control plane + 1 worker, pick both hosts, Bootstrap with Cilium.
 
 ### C. Manage a dedicated server (Portal)
 
@@ -71,9 +71,6 @@ Minimal two-node path: 1 control plane + 1 worker, pick both hosts, Bootstrap wi
 ## Next steps
 
 - [Using the Dashboard](using-the-dashboard.md)
-- [Admin basics](admin-basics.md)
-- [Page guides](pages/README.md)
-- [Common workflows](workflows.md)
 
 ## Operate from the console (UX)
 
