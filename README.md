@@ -124,7 +124,7 @@ Full walkthrough: [docs/getting-started.md](docs/getting-started.md) · Helm ref
 
 <div align="center">
 
-**IronWolf** by [Zyvor AI Labs](https://zyvor.dev) · © 2026 · [Site](https://zyvorai.github.io/zyvor-ironwolf-site/) · [License](LICENSE)
+**IronWolf** by [Zyvor AI Labs](https://zyvor.dev) · © 2027 · [Site](https://zyvorai.github.io/zyvor-ironwolf-site/) · [License](LICENSE)
 
 </div>
 
