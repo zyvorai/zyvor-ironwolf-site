@@ -719,13 +719,10 @@ Use `-n` / `--namespace` to target a specific namespace (defaults to the current
 
 ## Further Reading
 
-- [Provisioning Guide](provisioning-guide.md) -- End-to-end: Ironic setup, network, register, inspect, provision, deprovision
 - [Tutorial](tutorial.md) -- Hands-on guide covering all 27 CRDs, host lifecycle, dashboard, CLI tools, and full API reference
 - [Architecture](architecture.md) -- System design, 27 controllers, reconciler wiring, data flows
 - [API Reference](api-reference.md) -- Complete field reference for all 27 CRDs + upstream Metal3 types
-- [OS Image Guide](os-image-guide.md) -- OS selection, image formats, golden image pipeline, disk encryption
 - [Helm Chart Reference](helm-values.md) -- Complete Helm values reference with examples
-- [Development Guide](development.md) -- Build from source, add a CRD, test, debug, release
 - [Production Checklist](production-checklist.md) -- HA, security, TLS, monitoring, upgrades, multi-tenancy
 - [Operations Guide](operations-guide.md) -- Deploy, upgrade, backup, all scripts and Makefile targets
 - [Troubleshooting](troubleshooting.md) -- Diagnostics for all CRDs, debug bundle, selftest
